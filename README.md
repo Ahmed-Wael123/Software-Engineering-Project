@@ -42,3 +42,4 @@ To ensure system reliability and end-to-end functionality across all user roles,
 * `FoodHub_Project_Gantt_Chart.pdf` — Project timeline and critical path schedule.
 * `context digram.jpeg` & `Final_merged_updated.pdf` — System diagrams and complete project documentation.
 * `Run the Project front and back.mp4` & `Automation Run Video.mp4` — Execution recordings.
+* `FoodHub_Presentation.pdf` — Project presentation slides covering system design, workflows, and testing.
