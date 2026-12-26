@@ -44,3 +44,4 @@ To ensure system reliability and end-to-end functionality across all user roles,
 * `Run the Project front and back.mp4` & `Automation Run Video.mp4` — Execution recordings.
 * `FoodHub_Presentation.pdf` — Project presentation slides covering system design, workflows, and testing.
 ..
+<!-- omar -->
